@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific files
+data/scores.json
+
+# Temporary test scripts
+*_temp.py
+testr_scores_temp.py
